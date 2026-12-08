@@ -15,6 +15,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # package.json links @craftsmith/regions as file:../regions; the private
+      # repository is read with a read-only deploy key (secret REGIONS_DEPLOY_KEY).
+      - name: Check out craftsmith/regions next to this repository
+        uses: actions/checkout@v4
+        with:
+          repository: craftsmithDev/regions
+          ssh-key: ${{ secrets.REGIONS_DEPLOY_KEY }}
+          path: _regions
+
+      - name: Move regions to ../regions
+        run: mv _regions ../regions
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
