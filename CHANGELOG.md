@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 - 2026-12-26
+
+### Security
+
+- CI installs the npm packages without their install scripts, pins every action to a commit, no longer keeps the deploy key for craftsmith/regions in the checkout and checks the npm and Composer advisories on every run. The data and both packages are unchanged.
+
 ## 1.1.0 - 2026-11-20
 
 - Country names, local languages and region names come from craftsmith/regions (docs/decisions.md D16). The rule files keep only the region codes; the build reads craftsmith/regions as a dev dependency, so both packages still have no runtime dependencies. Every region code must exist there.

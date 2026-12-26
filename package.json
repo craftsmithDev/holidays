@@ -1,6 +1,6 @@
 {
   "name": "@craftsmith/holidays",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Public holidays of 18 Western European countries, national and regional, with the legal source for every day: half days, substitute days, public, bank and observance types. Same data and results as the Composer package craftsmith/holidays.",
   "license": "MIT",
   "author": "craftsmith",
